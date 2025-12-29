@@ -1,0 +1,1 @@
+# Python-program-to-check-the-given-integer-is-multiple-of-5
